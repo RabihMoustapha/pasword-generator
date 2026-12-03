@@ -1,58 +1,47 @@
-# 🔐 Random Password Generator
+# Password Generator
 
-A simple, lightweight, and modern web application built with **HTML5**, **CSS3**, and **Vanilla JavaScript**. This tool helps users instantly generate secure, unpredictable 15-character passwords containing a mix of uppercase letters, lowercase letters, numbers, and special symbols.
+A small browser-based password generator built with vanilla JavaScript, HTML, and CSS. The interface generates a 15-character password using a pool of letters, digits, and special characters.
 
----
+## Features
 
-## ✨ Features
+- Generate a 15-character password on demand.
+- Use uppercase letters, lowercase letters, numbers, and special characters.
+- Simple dark-themed interface.
+- Runs entirely in the browser with no external dependencies.
 
-* **Instant Generation:** Generates a random 15-character secure password at the click of a button.
-* **Complex Character Set:** Utilizes letters (A-Z, a-z), numbers (0-9), and special characters (`~`, `!`, `@`, `#`, `$`, etc.) for maximum security.
-* **Modern Minimalist UI:** Designed with a clean dark theme and vibrant accent colors for an optimal user experience.
-* **Zero Dependencies:** Built entirely with vanilla web technologies—no frameworks, libraries, or package managers required.
+## Technology
 
----
+- HTML5
+- CSS3
+- JavaScript
 
-## 📁 Directory Structure
+## Project structure
 
 ```text
-├── 📄 index.html        # Main HTML layout and structure
-├── 📄 scripts.js        # Core JavaScript logic for password generation
-└── 📄 styles.css        # Custom styling and dark theme layout
+.
+├── index.html
+├── scripts.js
+├── styles.css
+└── README.md
 ```
 
----
+## Run locally
 
-## 🚀 Getting Started
-To run this project locally, follow these simple steps:
+1. Clone the repository:
 
-**Clone the repository:**
-
-```Bash
-git clone [https://github.com/your-username/random-password-generator.git](https://github.com/your-username/random-password-generator.git)
+```bash
+git clone https://github.com/RabihMoustapha/pasword-generator.git
+cd pasword-generator
 ```
 
-**Navigate to the project directory:**
+2. Open `index.html` in a modern browser.
 
-```
-Bash
-cd random-password-generator
-```
+## How it works
 
-**Open the application:**
+The JavaScript builds a character pool and selects characters to construct a password, then updates the page to display the result.
 
-* Double-click the index.html file to open it in your preferred web browser, or use a live server extension (like Live Server in VS Code).
+> **Security note:** The current implementation uses JavaScript's `Math.random()`. It is suitable as a learning demo, but it is not a cryptographically secure password generator. Use the Web Crypto API (such as `crypto.getRandomValues()`) before presenting this as a security tool.
 
----
+## Project focus
 
-## 💡 How It Works
-* Character Pool: An array containing alphanumeric and special characters is defined in scripts.js.
-
-* Randomization: When the Generate Password button is clicked, the generate_password() function loops 15 times, picking a random index using Math.random() and Math.floor().
-
-* DOM Update: The generated string is then injected into the DOM to display the secure password to the user.
-
----
-
-## 📜 License
-This project is open-source and available under the MIT License.
+A frontend exercise demonstrating JavaScript randomization, string construction, DOM manipulation, and basic UI interaction.
